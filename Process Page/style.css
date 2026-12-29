@@ -1,0 +1,127 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    background-image:url('./processbckgimg.png');
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100%;
+    border:1px solid #374151;
+    width:46.875rem;
+}
+.main{
+    padding-top:5rem;
+    padding-bottom:2rem;
+    padding-left: 1.2rem;
+    font-size: x-large;
+
+}
+
+.head h5{
+    color:#6B59D0;
+    padding:0.625rem;
+    font-size:x-large;
+    font-weight: bolder;
+}
+.head h1{
+    padding:0.625rem;
+    color:#374151;
+    font-weight: bolder;
+}
+
+.content-1 h3{
+    padding:0.625rem;
+    color:#374151;
+}
+.content-1 p{
+    padding:0.625rem;
+}
+.content-1 img{
+    padding:0.625rem;
+}
+.content-2 h3{
+    padding:0.625rem;
+    color:#374151;
+}
+.content-2 p{
+    padding:0.625rem;
+}
+.content-2 img{
+    padding:0.625rem;
+}
+.content-3 h3{
+    padding:0.625rem;
+    color:#374151;
+}
+.content-3 p{
+    padding:0.625rem;
+}
+.content-3 img{
+    padding:0.625rem;
+}
+.content-4 h3{
+    padding:0.625rem;
+    color:#374151;
+}
+.content-4 p{
+    padding:0.625rem;
+}
+.content-4 img{
+    padding:0.625rem;
+}
+
+
+@media (min-width: 1024px) {
+  .grid-content {
+   display:grid;
+   grid-template-columns: auto auto;
+  }
+ 
+}
+@media (min-width: 1280px) {
+  .grid-content {
+   display:grid;
+   grid-template-columns: auto auto auto auto;
+  }
+ .container{
+    width:100%;
+ }
+ .content-1 img{
+    padding-top:1.25rem;
+    padding-bottom: 1.25rem;
+    padding-right: 1.99rem;
+    padding-left: 1.25rem;
+}
+.content-2 img{
+    padding:1.25rem;
+}
+.content-3 img{
+    padding:1.25rem;
+}
+.content-4 img{
+    padding:1.25rem;
+}
+.head h1{
+    padding-top:1.25rem;
+    padding-bottom:3.25rem;
+    padding-right:3.25rem ;
+    color:#374151;
+    font-weight: bolder;
+    width:800px;
+}
+.head h5{
+    color:#6B59D0;
+    padding-top:5.625rem;
+    font-weight: bolder;
+}
+.content-1 p{
+    font-size:x-large;
+}
+.content-3 p{
+    font-size:smaller;
+}
+.content-4 p{
+    font-size:smaller;
+}
+}
