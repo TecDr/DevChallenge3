@@ -1,0 +1,151 @@
+*{
+    box-sizing: border-box;
+}
+.container{
+    border:1px solid #E5E7EB;
+}
+.head{
+    width:410px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 20px;
+    padding-top: 40px;
+}
+.head h1{
+    padding-left: 50px;
+}
+.head p{
+    color:#4D5562;
+}
+
+.boxes{
+    display:grid;
+    grid-template-columns: auto auto auto auto auto;
+    padding-top: 60px;
+}
+.boxhead-1{
+    color:#121826;
+    padding-top: 165px;
+    font-weight: 600;
+}
+.free{
+    color:#263FA9;
+    font-weight:600;
+    font-size: larger;
+}
+.team{
+    color:#263FA9;
+    font-weight:600;
+    font-size: larger;
+}
+.enterprise{
+    color:#263FA9;
+    font-weight:600;
+    font-size: larger;
+}
+p.popular{
+    color:#FFFFFF;
+    font-size: larger;
+    border:1px solid #263FA9;
+    border-radius: 30px;
+    width:80px;
+    margin-left: 100px;
+    background-color: #263FA9;
+    padding-left: 6px;
+    padding-bottom: 2px;
+}
+.start{
+    color:#263FA9;
+    font-weight:600;
+    font-size: larger;
+}
+.boxhead-4{
+    border:1px solid #121826;
+    color:#FFFFFF;
+    background-color: #121826;
+    background-image: linear-gradient(#121826 90.8%, #7C4F1E 10%);
+    padding-top: 18px;
+    border-radius: 10px;
+}
+.head-4 h1{
+    padding-left: 100px;
+}
+
+.head-44{
+   text-align: center;
+}
+.start-4{
+    text-align: center;
+    color:#FFFFFF;
+    font-weight: 600;
+}
+.boxhead-3{
+    font-weight: 600;
+    color:#121826;
+    text-align: center;
+    padding-top:24px;
+}
+.boxhead-2{
+    font-weight: 600;
+    color:#121826;
+    text-align: center; 
+    padding-top:24px;
+}
+.boxhead-5{
+    color:#121826;
+    text-align: center;
+    font-weight: 600;
+    padding-top:24px;
+}
+.start{
+    
+    font-weight: 600;
+}
+@media (min-width: 1280px) {
+  /* Styles for screens 1024px and larger */
+  
+}
+@media (min-width: 1024px) {
+  /* Styles for screens 1024px and larger */
+.boxhead-2{
+    display: none;
+}
+}
+@media (max-width: 640px) {
+  /* Styles for screens 1024px and larger */
+.boxhead-3{
+    display: none;
+}
+.boxhead-2{
+    display: none;
+}
+.container{
+    width:500px;
+    margin-left: auto;
+    margin-right:auto;
+}
+.head{
+    padding-left: 30px;
+}
+.head-4 h1{
+    padding-right: 110px;
+}
+.popular{
+    margin-right: 50px;
+}
+.boxhead-1{
+    padding-top: 165px;
+    border-radius: 10px;
+}
+
+.boxhead-4{
+    padding-top: 20px;
+    border-radius: 10px;
+    background-image: linear-gradient(#121826 91.3%, #7C4F1E 10%);
+}
+.boxhead-5{
+    padding-top: 25px;
+    border-radius: 10px;
+}
+
+}
