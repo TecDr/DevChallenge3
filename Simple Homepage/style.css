@@ -1,0 +1,183 @@
+*{
+    box-sizing: border-box;
+}
+.container{
+    border:1px solid #909193;
+    width:40.625rem;
+    height:880px;
+}
+.head-logo{
+    display: flex;
+    padding-top: 20px;
+}
+.logo-2 img{
+    padding-left: 28.125rem;
+}
+.main-image img{
+    padding-left:100px;
+}
+.letters{
+    padding-top: 30px;
+}
+.letters h5{
+    padding-bottom: 15px;
+    font-weight: 645;
+}
+.letters h1{
+    padding-bottom: 25px;
+    font-size:55px;
+}
+.letters p{
+    font-size:x-large;
+    color: #223344;
+}
+.letters h1{
+    padding-right: 30px;
+}
+.btn{
+    display:flex;
+    flex-direction: row;
+    padding-bottom: 40px;
+
+}
+
+.button-1 button{
+    font-size:large;
+    width: 150px;
+    height:45px;
+    background-color: #2A4DD0;
+    color:#FFFFFF;
+    border-radius: 10px;
+}
+.demo{
+    padding-left: 30px;
+}
+.demo h4{
+    padding-top:7px;
+    text-decoration: underline;
+    color:#2A4DD0;
+}
+.footer{
+    display:flex;
+
+}
+.cards{
+    display:flex;
+    white-space: nowrap;
+}
+.cards img{
+    width:30px;
+}
+.cards p{
+    padding-left: 8px;
+    padding-top: 15px;
+    color:#223344;
+}
+.software{
+    display:flex;
+    padding-left: 30px;
+    white-space: nowrap;
+}
+.software img{
+    width:30px;
+}
+.software p{
+    padding-top: 15px;
+    padding-left: 8px;
+    color:#223344;
+}
+.content{
+    display:none;
+}
+
+@media (min-width: 1024px) {
+
+.container{
+    width: 885px;
+    padding-left:70px;
+    height:700px;
+    padding-right: 50px;
+}
+
+  .main-details {
+   display:flex;
+   flex-wrap: wrap;
+
+  }
+
+ .flex-image{
+    display:flex;
+    flex-direction: row-reverse;
+ }
+ .main-image img{
+    padding-left: 5px;
+    padding-top: 120px;
+ }
+ .letters h5{
+    padding-top: 40px;
+ }
+ .content{
+    display:flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+ }
+ .content p{ 
+    flex-wrap: nowrap;
+ }
+ p.about-us{
+    padding-left:120px;
+    font-weight: bold;
+ }
+ p.product{
+padding-left: 30px;
+    font-weight: bold;
+ }
+ p.resource{
+    padding-left: 30px;
+    font-weight: bold;
+ }
+ p.contact{
+    padding-left: 30px;
+    font-weight: bold;
+ }
+ .about-us{
+    white-space: nowrap;
+ }
+.logo-2 img{
+    display:none;
+}
+}
+
+
+
+@media (min-width: 300px) {
+
+.logo-2 img{
+padding-left: 310px;
+}
+
+}
+
+
+@media (min-width: 600px) {
+
+.logo-2 img{
+padding-left: 350px;
+}
+
+}
+@media (min-width: 768px) {
+
+.logo-2 img{
+padding-left: 430px;
+}
+
+}
+@media (min-width: 1280px) {
+
+.btn{
+    display:flex;
+}
+
+}
